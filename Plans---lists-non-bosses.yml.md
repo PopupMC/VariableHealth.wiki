@@ -1,0 +1,71 @@
+```yml
+non boss mobs:
+  - bat
+  - bee
+  - blaze
+  - cat
+  - cave spider
+  - chicken
+  - cod
+  - cow
+  - creeper
+  - dolphin
+  - donkey
+  - drowned
+  - elder guardian
+  - enderman
+  - endermite
+  - evoker
+  - fox
+  - ghast
+  - giant
+  - guardian
+  - hoglin
+  - horse
+  - husk
+  - illusioner
+  - iron golem
+  - llama
+  - magma cube
+  - mule
+  - mushroom cow
+  - ocelot
+  - panda
+  - parrot
+  - phantom
+  - pig
+  - piglin
+  - piglin brute
+  - pillager
+  - polar bear
+  - pufferfish
+  - rabbit
+  - ravager
+  - salmon
+  - sheep
+  - shulker
+  - silverfish
+  - skeleton
+  - skeleton horse
+  - slime
+  - snowman
+  - spider
+  - squid
+  - stray
+  - strider
+  - trader llama
+  - tropical fish
+  - turtle
+  - vex
+  - villager
+  - vindicator
+  - wandering trader
+  - witch
+  - wither skeleton
+  - wolf
+  - zoglin
+  - zombie
+  - zombie horse
+  - zombie villager
+  - zombified piglin
+```
